@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img">
+  <title>DaVinci Resolve</title>
+  <defs>
+    <!-- Rainbow border gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#00D4B4"/>
+      <stop offset="25%"  stop-color="#4BC8F0"/>
+      <stop offset="50%"  stop-color="#8B5CF6"/>
+      <stop offset="75%"  stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+    <!-- Blue teardrop gradient (top) -->
+    <radialGradient id="blueGrad" cx="40%" cy="30%" r="65%">
+      <stop offset="0%"   stop-color="#A8E6FF"/>
+      <stop offset="40%"  stop-color="#4DC8F0"/>
+      <stop offset="100%" stop-color="#0E7EC4"/>
+    </radialGradient>
+    <!-- Yellow-green teardrop gradient (bottom-left) -->
+    <radialGradient id="greenGrad" cx="40%" cy="30%" r="65%">
+      <stop offset="0%"   stop-color="#E8FF80"/>
+      <stop offset="40%"  stop-color="#C8E840"/>
+      <stop offset="100%" stop-color="#78A800"/>
+    </radialGradient>
+    <!-- Red-pink teardrop gradient (bottom-right) -->
+    <radialGradient id="redGrad" cx="40%" cy="30%" r="65%">
+      <stop offset="0%"   stop-color="#FFCCD0"/>
+      <stop offset="40%"  stop-color="#F87090"/>
+      <stop offset="100%" stop-color="#D03050"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer border (rainbow gradient rounded square) -->
+  <rect x="0" y="0" width="512" height="512" rx="112" ry="112" fill="url(#borderGrad)"/>
+  <!-- Inner dark navy background -->
+  <rect x="18" y="18" width="476" height="476" rx="96" ry="96" fill="#1C2B3A"/>
+
+  <!-- Top blue teardrop (circle + pointed bottom tip) -->
+  <!-- Teardrop = ellipse with a downward point -->
+  <g transform="translate(256, 168)">
+    <path d="M0,-95 C52,-95 90,-58 90,-10 C90,38 52,72 0,95 C-52,72 -90,38 -90,-10 C-90,-58 -52,-95 0,-95 Z"
+          fill="url(#blueGrad)"/>
+  </g>
+
+  <!-- Bottom-left yellow-green teardrop -->
+  <g transform="translate(158, 310) rotate(-30)">
+    <path d="M0,-82 C46,-82 78,-50 78,-10 C78,32 46,62 0,82 C-46,62 -78,32 -78,-10 C-78,-50 -46,-82 0,-82 Z"
+          fill="url(#greenGrad)"/>
+  </g>
+
+  <!-- Bottom-right red teardrop -->
+  <g transform="translate(354, 310) rotate(30)">
+    <path d="M0,-82 C46,-82 78,-50 78,-10 C78,32 46,62 0,82 C-46,62 -78,32 -78,-10 C-78,-50 -46,-82 0,-82 Z"
+          fill="url(#redGrad)"/>
+  </g>
+</svg>

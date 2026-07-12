@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img">
+  <title>Adobe Premiere Pro</title>
+
+  <!-- Deep navy-purple background, official color #00005B -->
+  <rect width="512" height="512" rx="110" ry="110" fill="#00005B"/>
+
+  <!--
+    P: large bold letter with proper bowl and counter hole
+    - Stem: x=48..135, full height y=72..445
+    - Bowl outer arcs from (135,72) right to peak ~(308,172) back to (135,265)
+    - Counter (inner hole) cut via evenodd: smaller D-shape inside the bowl
+  -->
+  <path fill="#9999FF" fill-rule="evenodd" d="
+    M 48,72
+    L 48,445
+    L 137,445
+    L 137,267
+    C 152,269 168,270 183,268
+    C 261,261 318,225 318,168
+    C 318,111 261,72 183,72
+    Z
+
+    M 137,142
+    C 148,140 165,138 183,138
+    C 228,138 244,155 244,168
+    C 244,181 228,200 183,202
+    C 166,204 149,203 137,202
+    Z
+  "/>
+
+  <!--
+    r: stem + open curved shoulder to the right
+    - Stem: x=330..410, y=167..445
+    - Shoulder curves from (410,167) → peak right ~(468,175) → curves down to (468,252)
+    - Filled triangle connects back to (410,240) to close the shoulder shape
+  -->
+  <path fill="#9999FF" d="
+    M 330,167
+    L 330,445
+    L 410,445
+    L 410,258
+    C 424,235 450,220 472,218
+    L 472,150
+    C 444,148 378,158 330,210
+    Z
+  "/>
+</svg>
